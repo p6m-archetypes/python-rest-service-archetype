@@ -10,8 +10,8 @@ jobs:
   acceptance:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
+      - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
         # The live tier boots the service via `uv run`; its uv supervisor can outlive prova's
         # teardown and hold the shared cache lock, which deadlocks the post-run `uv cache prune`.
         # Acceptance runs are infrequent, so skip the shared cache to avoid that lock contention.
