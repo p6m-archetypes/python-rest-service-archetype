@@ -8,6 +8,8 @@ proofs = ["proofs"]
 # CI runs the same suite; docker is the only capability a runner needs (S8b).
 [profiles.ci]
 format = "json"
+# CI heeds the p6m-pin reminder, so a slip from the released v1 tag back to a branch fails CI.
+heed = ["p6m-pin"]
 
 [profiles.e2e]
 proofs = ["e2e"]
