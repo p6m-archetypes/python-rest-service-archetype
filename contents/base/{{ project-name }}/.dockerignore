@@ -8,3 +8,7 @@
 .pytest_cache/
 .git/
 .platform/
+# Local settings: the platform injects configuration at deploy time, and a workstation's .env can
+# hold credentials, so none of it goes into the image.
+.env
+.env.*
