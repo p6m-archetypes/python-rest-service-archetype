@@ -27,3 +27,9 @@ mysql    = "prova-rs/prova-mysql@v1"
 p6m      = { git = "https://github.com/p6m-archetypes/prova-p6m-standards", tag = "v1" }
 # The reusable deploy-loop proof consumed by the e2e suite, pinned to its floating v1 tag.
 deploy   = "p6m-archetypes/prova-p6m-deploy-loop@v1"
+
+# The claims: what every render guarantees, as `<!-- claim: id -->` anchors in docs/design. Each
+# proof names the claim it covers; CI runs `prova attest` and `prova specs backfill` after the suite.
+[[specs.source]]
+type = "directory"
+path = "docs/design"

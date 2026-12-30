@@ -5,3 +5,6 @@
 # it is never shareable; `annotations/` is regenerated from the installed prova and its plugins.
 /.luarc.json
 /annotations/
+
+# Prova run records and journals, local to each machine.
+.prova/var/
